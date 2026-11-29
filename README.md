@@ -23,7 +23,7 @@ A server-rendered memo app built with Express, EJS and MySQL. You can create, li
 
 ## Getting started
 
-Create the database and table. The connection settings (`root` / `root` on `localhost`) are in `routes/index.js`.
+Create the database and table.
 
 ```sql
 CREATE DATABASE memoapp;
@@ -34,7 +34,9 @@ CREATE TABLE memo (
 );
 ```
 
+Pass the MySQL password as an environment variable. `DB_HOST`, `DB_USER` and `DB_NAME` default to `localhost`, `root` and `memoapp`.
+
 ```bash
 npm install
-npm start   # http://localhost:3000
+DB_PASSWORD=<your MySQL password> npm start   # http://localhost:3000
 ```

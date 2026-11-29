@@ -4,10 +4,10 @@ const mysql = require('mysql2');
 // const app = require('../app');
 
 const connection = mysql.createConnection({
-  host :  'localhost',
-  user:  'root',
-  password:  '',
-  database:  'memoapp'
+  host: process.env.DB_HOST || 'localhost',
+  user: process.env.DB_USER || 'root',
+  password: process.env.DB_PASSWORD,
+  database: process.env.DB_NAME || 'memoapp'
 });
 /* GET home page. */
 router.get('/', (req, res) => {

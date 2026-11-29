@@ -23,7 +23,7 @@ Express・EJS・MySQL で作った、サーバー側で画面を作るメモア�
 
 ## 起動方法
 
-データベースとテーブルを作ります。接続情報(`localhost` の `root` / `root`)は `routes/index.js` にあります。
+データベースとテーブルを作ります。
 
 ```sql
 CREATE DATABASE memoapp;
@@ -34,7 +34,9 @@ CREATE TABLE memo (
 );
 ```
 
+MySQL のパスワードは環境変数で渡します。`DB_HOST`・`DB_USER`・`DB_NAME` は省略すると `localhost`・`root`・`memoapp` になります。
+
 ```bash
 npm install
-npm start   # http://localhost:3000
+DB_PASSWORD=<MySQLのパスワード> npm start   # http://localhost:3000
 ```
