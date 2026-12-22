@@ -10,6 +10,14 @@ Express・EJS・MySQL で作った、サーバーで描画するメモアプリ�
 |---|
 | ![編集ページ](docs/screenshots/edit.png) |
 
+### スマートフォン
+
+<p>
+  <img src="docs/screenshots/mobile.png" alt="スマートフォンのメモ一覧" width="260">
+  &nbsp;
+  <img src="docs/screenshots/mobile-edit.png" alt="スマートフォンの編集ページ" width="260">
+</p>
+
 | | 使っているもの |
 |---|---|
 | サーバー | Node.js 22.9 以上 / Express 5 / EJS 7 |

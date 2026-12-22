@@ -10,6 +10,14 @@ A server-rendered memo app built with Express, EJS and MySQL. Memos hang like sh
 |---|
 | ![Edit page](docs/screenshots/edit.png) |
 
+### Mobile
+
+<p>
+  <img src="docs/screenshots/mobile.png" alt="Memo list on mobile" width="260">
+  &nbsp;
+  <img src="docs/screenshots/mobile-edit.png" alt="Edit page on mobile" width="260">
+</p>
+
 | | Stack |
 |---|---|
 | Server | Node.js 22.9+ / Express 5 / EJS 7 |
