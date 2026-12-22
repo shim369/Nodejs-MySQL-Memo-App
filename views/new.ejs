@@ -1,25 +1,15 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <title><%= title %></title>
-    <link rel="stylesheet" href="/css/style.css">
-  </head>
-  <body>
-    <header>
-      <a class="header-logo">Node Memo App</a>
-    </header>
-    <div class="container">
-      <div class="container-header">
-        <h1>Memo作成</h1>
+<%- include('partials/head') %>
+    <section class="hero hero-page">
+      <div class="hero-art" data-lottie="hero" aria-hidden="true"></div>
+      <div class="hero-text">
+        <h1>新しいメモを、<br>一枚。</h1>
+        <p>作成すると、一覧の物干しロープに並びます。</p>
+        <%- include('partials/memo-form', { action: '/create', submitLabel: '作成する', autofocus: true }) %>
+        <a class="back-link" href="/">一覧にもどる</a>
       </div>
-      <div class="item-form-wrapper">
-        <form action="/create" method="post">
-          <input name="itemName" type="text" maxlength="<%= maxTitle %>" required>
-          <input type="submit" value="作成する">
-        </form>
-      </div>
-      <a href="/" class="cancel-button">もどる</a>
+      <div class="clouds clouds-top" data-lottie="clouds-top" data-fit="xMidYMax slice" aria-hidden="true"></div>
+    </section>
+    <div class="page-gap" aria-hidden="true">
+      <div class="clouds clouds-mid" data-lottie="clouds-mid" data-fit="xMidYMin slice"></div>
     </div>
-  </body>
-</html>
+<%- include('partials/foot') %>

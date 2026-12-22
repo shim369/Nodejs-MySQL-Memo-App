@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= title %></title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="/">Node Memo App</a>
+    <div class="header-menu">
+      <button class="motion-toggle" type="button" aria-pressed="false">動きを止める</button>
+      <% if (locals.onIndex) { %>
+      <a class="button" href="#new-memo" data-focus-form>新規作成</a>
+      <% } else { %>
+      <a class="button" href="/new">新規作成</a>
+      <% } %>
+    </div>
+  </header>
+
+  <main>

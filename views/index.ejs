@@ -1,45 +1,38 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <title><%= title %></title>
-    <link rel="stylesheet" href="/css/style.css">
-  </head>
-  <body>
-    <header>
-      <a class="header-logo">Node Memo App</a>
-    </header>
-    <div class="container">
-      <div class="container-header">
-        <h1>Memo List</h1>
-        <a href="/new" class="new-button">+ 新規作成</a>
+<%- include('partials/head', { onIndex: true }) %>
+    <section class="hero">
+      <div class="hero-art" data-lottie="hero" aria-hidden="true"></div>
+      <div class="hero-text">
+        <h1>思いついたら、<br>紙を一枚。</h1>
+        <p>書いたメモは、下の物干しロープに並びます。</p>
+        <%- include('partials/memo-form', { action: '/create', submitLabel: '作成する' }) %>
       </div>
-      <div class="index-table-wrapper">
-        <div class="table-head">
-          <span class="id-column">ID</span>
-          <span>List Title</span>
-        </div>
-        <ul class="table-body">
-          <% items.forEach(item => { %>
-            <li>
-              <div class="item-data">
-                <span class="id-column">
-                  <%= item.id %>
-                </span>
-                <span class="name-column">
-                  <%= item.title %>
-                </span>
-              </div>
-              <div class="item-menu">
-                <form action="/delete/<%= item.id %>" method="post">
-                  <input type="submit" value="削除">
-                </form>
-                <a href="/edit/<%= item.id %>">編集</a>
-              </div>
-            </li>
-          <% }); %>
-        </ul>
+      <div class="clouds clouds-top" data-lottie="clouds-top" data-fit="xMidYMax slice" aria-hidden="true"></div>
+    </section>
+
+    <section class="list" aria-labelledby="list-title">
+      <div class="clouds clouds-mid" data-lottie="clouds-mid" data-fit="xMidYMin slice" aria-hidden="true"></div>
+      <div class="list-head">
+        <h2 id="list-title">メモ一覧</h2>
+        <p class="list-count" aria-live="polite"><span><%= items.length %></span>枚のメモ</p>
       </div>
-    </div>
-  </body>
-</html>
+      <svg class="ropes" aria-hidden="true"></svg>
+      <div class="birds" aria-hidden="true"></div>
+      <p class="list-empty"<% if (items.length) { %> hidden<% } %>>ロープは空っぽです。最初の一枚を書いてみましょう。</p>
+      <ul class="memos">
+        <% items.forEach((item) => { %>
+        <li class="memo" data-id="<%= item.id %>">
+          <div class="memo-body">
+            <div class="memo-paper" data-lottie="paper" data-fit="none" aria-hidden="true"></div>
+            <span class="memo-id"><%= item.id %></span>
+            <p class="memo-title"><%= item.title %></p>
+            <div class="memo-menu">
+              <a href="/edit/<%= item.id %>" aria-label="「<%= item.title %>」を編集">編集</a>
+              <form action="/delete/<%= item.id %>" method="post"><button type="submit" aria-label="「<%= item.title %>」を削除">削除</button></form>
+            </div>
+          </div>
+        </li>
+        <% }); %>
+        <li class="crane" data-lottie="crane" aria-hidden="true"></li>
+      </ul>
+    </section>
+<%- include('partials/foot', { onIndex: true }) %>

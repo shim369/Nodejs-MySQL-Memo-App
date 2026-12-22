@@ -1,0 +1,6 @@
+<form class="memo-form" id="new-memo" action="<%= action %>" method="post">
+  <label class="visually-hidden" for="item-name">メモの内容</label>
+  <input id="item-name" name="itemName" type="text" maxlength="<%= maxTitle %>" required autocomplete="off" placeholder="例：牛乳と卵を買って帰る" value="<%= locals.value || '' %>"<% if (locals.autofocus) { %> autofocus<% } %>>
+  <button type="submit"><%= submitLabel %></button>
+  <div class="launch" aria-hidden="true"></div>
+</form>

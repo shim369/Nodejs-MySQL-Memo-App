@@ -1,26 +1,15 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <title><%= title %></title>
-    <link rel="stylesheet" href="/css/style.css">
-  </head>
-  <body>
-    <header>
-      <a class="header-logo">Node Memo App</a>
-    </header>
-    <div class="container">
-      <div class="container-header">
-        <h1>編集</h1>
-        <a href="/" class="cancel-button">キャンセル</a>
+<%- include('partials/head') %>
+    <section class="hero hero-page">
+      <div class="hero-art" data-lottie="hero" aria-hidden="true"></div>
+      <div class="hero-text">
+        <h1>メモを、<br>書き直す。</h1>
+        <p>ID <%= item.id %> のメモを編集しています。</p>
+        <%- include('partials/memo-form', { action: '/update/' + item.id, submitLabel: '更新する', value: item.title, autofocus: true }) %>
+        <a class="back-link" href="/">キャンセルして一覧へ</a>
       </div>
-      <div class="item-form-wrapper">
-        <p class="form-label">Memo</p>
-        <form action="/update/<%= item.id %>" method="post">
-          <input name="itemName" value="<%= item.title %>" type="text" maxlength="<%= maxTitle %>" required>
-          <input type="submit" value="更新する">
-        </form>
-      </div>
+      <div class="clouds clouds-top" data-lottie="clouds-top" data-fit="xMidYMax slice" aria-hidden="true"></div>
+    </section>
+    <div class="page-gap" aria-hidden="true">
+      <div class="clouds clouds-mid" data-lottie="clouds-mid" data-fit="xMidYMin slice"></div>
     </div>
-  </body>
-</html>
+<%- include('partials/foot') %>

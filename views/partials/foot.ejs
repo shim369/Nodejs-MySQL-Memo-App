@@ -1,0 +1,20 @@
+  </main>
+
+  <footer class="sea">
+    <div class="sea-art" data-lottie="sea" data-fit="xMaxYMin slice" aria-hidden="true"></div>
+    <div class="sea-inner">
+      <p class="sea-title">書き忘れは、<br>ありませんか。</p>
+      <% if (locals.onIndex) { %>
+      <a class="button button-yellow" href="#new-memo" data-focus-form>新規作成</a>
+      <% } else { %>
+      <a class="button button-yellow" href="/new">新規作成</a>
+      <% } %>
+      <div class="sea-foot"><span>Node Memo App</span><span>Node.js / Express / EJS / MySQL</span></div>
+    </div>
+  </footer>
+
+  <script src="/js/lottie.min.js"></script>
+  <script src="/js/animations.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>
