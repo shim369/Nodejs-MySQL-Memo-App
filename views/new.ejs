@@ -15,7 +15,7 @@
       </div>
       <div class="item-form-wrapper">
         <form action="/create" method="post">
-          <input name="itemName" type="text">
+          <input name="itemName" type="text" maxlength="<%= maxTitle %>" required>
           <input type="submit" value="作成する">
         </form>
       </div>

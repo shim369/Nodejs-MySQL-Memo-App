@@ -17,7 +17,7 @@
       <div class="item-form-wrapper">
         <p class="form-label">Memo</p>
         <form action="/update/<%= item.id %>" method="post">
-          <input name="itemName" value="<%= item.title %>" type="text">
+          <input name="itemName" value="<%= item.title %>" type="text" maxlength="<%= maxTitle %>" required>
           <input type="submit" value="更新する">
         </form>
       </div>
