@@ -4,19 +4,13 @@
 
 A server-rendered memo app built with Express, EJS and MySQL. Memos hang like sheets of paper on a clothesline: you can create, list, edit and delete them.
 
-![Memo list](docs/screenshots/index.png)
-
-| Edit page |
-|---|
-| ![Edit page](docs/screenshots/edit.png) |
-
-### Mobile
-
-<p>
-  <img src="docs/screenshots/mobile.png" alt="Memo list on mobile" width="260">
-  &nbsp;
-  <img src="docs/screenshots/mobile-edit.png" alt="Edit page on mobile" width="260">
-</p>
+<table>
+  <tr><th>PC</th><th>Smartphone</th></tr>
+  <tr>
+    <td valign="top"><img src="docs/screenshots/screenshot-pc.png" alt="PC" width="600"></td>
+    <td valign="top"><img src="docs/screenshots/screenshot-sp.png" alt="Smartphone" width="180"></td>
+  </tr>
+</table>
 
 | | Stack |
 |---|---|

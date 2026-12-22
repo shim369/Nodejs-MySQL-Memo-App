@@ -4,19 +4,13 @@
 
 Express・EJS・MySQL で作った、サーバーで描画するメモアプリです。メモは物干しロープに吊るした紙のように並び、作成・一覧・編集・削除ができます。
 
-![メモ一覧](docs/screenshots/index.png)
-
-| 編集ページ |
-|---|
-| ![編集ページ](docs/screenshots/edit.png) |
-
-### スマートフォン
-
-<p>
-  <img src="docs/screenshots/mobile.png" alt="スマートフォンのメモ一覧" width="260">
-  &nbsp;
-  <img src="docs/screenshots/mobile-edit.png" alt="スマートフォンの編集ページ" width="260">
-</p>
+<table>
+  <tr><th>PC</th><th>スマートフォン</th></tr>
+  <tr>
+    <td valign="top"><img src="docs/screenshots/screenshot-pc.png" alt="PC" width="600"></td>
+    <td valign="top"><img src="docs/screenshots/screenshot-sp.png" alt="スマートフォン" width="180"></td>
+  </tr>
+</table>
 
 | | 使っているもの |
 |---|---|
